@@ -21,7 +21,7 @@
 
 
   <img
-      src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=35&duration=3000&color=1A237E&center=true&vCenter=true&width=900&lines=Full-Stack+Engineer+OneHealthAssist.;Ex-Intern+Codolog;"
+      src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=30&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=900&lines=Full-Stack+Engineer+%40+OneHealthAssist;Next.js+%E2%80%A2+Node.js+%E2%80%A2+MERN;Exploring+AI+Engineering;Open+to+Remote+Roles"
       alt="Typing SVG"
       style="max-width: 100%; height: auto;"
     />
@@ -42,13 +42,16 @@
 <div align="left">
     <h2>About Me</h2>
     <p style="max-width: 800px;">
-        🚀 I’m a passionate Full-Stack MERN Developer with hands-on experience building scalable, production-ready applications using <b>Next.js</b>, <b>Node.js</b>, <b>Express</b>, <b>MongoDB</b>, and modern development workflows.
+        🚀 I'm a <b>Full-Stack Engineer</b> at <b>One Health Assist</b>, building healthcare products used by <b>50,000+ people every day</b> with <b>Next.js</b>, <b>Node.js</b>, <b>Express</b> and <b>MongoDB</b>.
     </p>
     <p style="max-width: 800px;">
-        💡 I enjoy working across both frontend interfaces and backend services—especially designing <b>APIs</b>, <b>microservices</b>, and <b>low-latency system communication</b>. My experience across startup, remote, freelancing, and internship environments has helped me gain valuable insights into real-world engineering challenges, performance optimization, and building systems with ownership and responsibility.
+        🏥 I've shipped features end-to-end — corporate wellness <b>Circles</b>, a <b>Sales Panel</b> with Find Doctor &amp; Lab Test integrations, <b>Lab Tests</b>, <b>PreventX</b> and the <b>OHA Dashboard</b>.
     </p>
     <p style="max-width: 800px;">
-        📘 I am also continuously strengthening my <b>Data Structures & Algorithms (DSA)</b> foundation and have solved <b>300+ problems</b>, enabling me to write clean, optimized, and maintainable code.
+        🤖 Now moving into <b>AI engineering</b> — building with LLMs and AI agents on top of solid full-stack foundations.
+    </p>
+    <p style="max-width: 800px;">
+        📘 <b>300+ DSA problems</b> solved · 💼 Freelancer · 🌍 <b>Open to remote roles</b>
     </p>
 </div>
 
