@@ -51,7 +51,10 @@
         🤖 Now moving into <b>AI engineering</b> — building with LLMs and AI agents on top of solid full-stack foundations.
     </p>
     <p style="max-width: 800px;">
-        📘 <b>300+ DSA problems</b> solved · 💼 Freelancer · 🌍 <b>Open to remote roles</b>
+        📘 <b>1000+ DSA problems</b> solved — <a href="https://www.geeksforgeeks.org/user/itsneetu/"><b>686 on GeeksforGeeks</b></a> (Coding Score 2697, 184-day POTD streak) &amp; <a href="https://leetcode.com/u/H95TknGBTL/"><b>380 on LeetCode</b></a> (190 Medium, 88 Hard)
+    </p>
+    <p style="max-width: 800px;">
+        💼 Freelancer · 🌍 <b>Open to remote roles</b>
     </p>
 </div>
 
